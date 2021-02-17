@@ -1,0 +1,1 @@
+Cada unidad de negocio crea su propia base de daos  donde resibe los datos fiscales de sus clientes para gilizar la captura de clientes que han elegido enviar sus daos  por este medio``
